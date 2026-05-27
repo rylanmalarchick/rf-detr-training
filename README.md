@@ -170,7 +170,7 @@ rf-detr-training/
 
 ## Deployment to Jetson
 
-1. **Train on RTX 4070:**
+1. **Train Model (Any GPU; below done on RTX 4070 Mobile):**
    ```bash
    python scripts/train.py --epochs 50 --batch-size 8
    ```
