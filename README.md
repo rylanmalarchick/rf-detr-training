@@ -2,6 +2,8 @@
 
 Fine-tuning RF-DETR (Real-time Fast DEtection TRansformer) for drone detection as part of the AIRHOUND UAV perception pipeline.
 
+> **Status:** not actively maintained. Built for the AIRHOUND UAV project and left up as a reference training pipeline. Issues and pull requests may not get a response.
+
 ## Overview
 
 This repository trains an RF-DETR model on a drone detection dataset and exports it for deployment on NVIDIA Jetson Orin. The trained weights integrate with the main AIRHOUND perception system.
@@ -26,8 +28,9 @@ This repository trains an RF-DETR model on a drone detection dataset and exports
 ### Install from source
 
 ```bash
-# Clone the repository (if not already part of EPPL)
-cd /path/to/EPPL/code/rf-detr-training
+# Clone the repository
+git clone https://github.com/rylanmalarchick/rf-detr-training.git
+cd rf-detr-training
 
 # Install in development mode
 pip install -e ".[dev]"
@@ -164,7 +167,6 @@ rf-detr-training/
 ├── weights/               # Saved models (gitignored)
 ├── runs/                  # TensorBoard logs (gitignored)
 ├── pyproject.toml         # Project configuration
-├── coding_standards.md    # Code style guide
 └── README.md              # This file
 ```
 
@@ -240,7 +242,7 @@ mypy src/
 - [RF-DETR Paper](https://arxiv.org/abs/2401.08206)
 - [RF-DETR GitHub](https://github.com/roboflow/rf-detr)
 - [Roboflow RF-DETR Docs](https://rfdetr.roboflow.com/)
-- [AIRHOUND Project](../airhound/)
+- [AIRHOUND Perception](https://github.com/rylanmalarchick/airhoundPerception)
 
 ## License
 
